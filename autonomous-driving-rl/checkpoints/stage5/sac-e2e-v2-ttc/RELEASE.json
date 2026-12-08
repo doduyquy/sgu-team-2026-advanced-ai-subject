@@ -1,0 +1,33 @@
+{
+  "checkpoint": "Stage 5 E2E SAC v2 (2M) + 2D TTC Safety Shield",
+  "agent_class": "src.agents.stage5_e2e_ttc_agent.Stage5E2ETtcAgent",
+  "model_sha256": "008c990c358a950b64a78bd46ae281cdba96dee36394b901b3160654ea15e6db",
+  "replay_included": false,
+  "observation_dim": 818,
+  "base_observation_dim": 409,
+  "shield_cfg": {
+    "horizon_s": 2.2,
+    "ttc_hard_s": 1.1,
+    "ttc_soft_s": 2.0,
+    "d_emerg_m": 3.0,
+    "time_headway_s": 0.8,
+    "dense_speed_cap_mps": 9.0,
+    "liveness_creep": false
+  },
+  "validation_on_96": {
+    "clean": 51,
+    "valid": 96,
+    "technical_failures": 0,
+    "mean_route_completion": 0.7053,
+    "hard_clean": 12
+  },
+  "test_on_60": {
+    "clean": 31,
+    "valid": 60,
+    "technical_failures": 0,
+    "mean_route_completion": 0.7415,
+    "hard_clean": 8,
+    "safety_failures": 20,
+    "timeouts": 9
+  }
+}

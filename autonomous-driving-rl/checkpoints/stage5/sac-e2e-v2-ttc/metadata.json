@@ -1,0 +1,51 @@
+{
+  "output": "runs/e2e-sac-v2-2m-cap1.5m-w16-seed101/model",
+  "device": "cuda",
+  "workers": 16,
+  "steps": 2000000,
+  "capacity": 1500000,
+  "learning_starts": 10000,
+  "seed": 101,
+  "milestone": 500000,
+  "lr_start": 0.0001,
+  "lr_end": 2e-05,
+  "observation_dim": 818,
+  "base_obs_dim": 409,
+  "architecture": "AutonomousDrivingFeaturesExtractor(Core+DeepSetsNPC+Task+LayerNorm)+SAC(256,256)+CosineLR",
+  "curriculum_stages": [
+    [
+      0.2,
+      [
+        0.45,
+        0.4,
+        0.1,
+        0.05
+      ]
+    ],
+    [
+      0.55,
+      [
+        0.25,
+        0.35,
+        0.25,
+        0.15
+      ]
+    ],
+    [
+      1.01,
+      [
+        0.25,
+        0.3,
+        0.3,
+        0.15
+      ]
+    ]
+  ],
+  "train_manifest_sha256": "be6f4a36ef4809f9c769e591589037a6445c8295138715077ce928a237ee8f6d",
+  "source_sha256": "570f0dce2f82a7b00cd43211184d1ec66299d9d186435a0c153ee05450df5c7e",
+  "reward": "native_metadrive",
+  "warm_start": false,
+  "physics_dt_s": 0.02,
+  "decision_repeat": 5,
+  "nominal_utd": 0.5
+}

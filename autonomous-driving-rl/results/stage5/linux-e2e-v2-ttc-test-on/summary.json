@@ -1,0 +1,20 @@
+{
+  "canonical_run": false,
+  "agent": "e2e_sac_v2_ttc_shield",
+  "suite": "test",
+  "traffic": "ON",
+  "model_sha256": "008c990c358a950b64a78bd46ae281cdba96dee36394b901b3160654ea15e6db",
+  "shield_cfg": {
+    "horizon_s": 2.2,
+    "ttc_hard_s": 1.1,
+    "ttc_soft_s": 2.0,
+    "d_emerg_m": 3.0,
+    "time_headway_s": 0.8,
+    "dense_speed_cap_mps": 9.0,
+    "liveness_creep": false
+  },
+  "planned": 60,
+  "valid": 60,
+  "clean": 31,
+  "technical_failures": 0
+}
